@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Polling System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Polling System</h1>
+            <div class="auth-form" id="authSection">
+                <input type="text" id="usernameInput" placeholder="Enter your username">
+                <button onclick="login()">Login</button>
+            </div>
+            <div id="status" class="status disconnected">Disconnected</div>
+        </header>
+        
+        <main>
+            <div class="poll-container">
+                <h2>What is your favorite programming language?</h2>
+                <div class="options" id="pollOptions" style="display: none;">
+                    <button class="poll-btn" onclick="castVote(0)">C / C++</button>
+                    <button class="poll-btn" onclick="castVote(1)">Python</button>
+                    <button class="poll-btn" onclick="castVote(2)">JavaScript</button>
+                    <button class="poll-btn" onclick="castVote(3)">Rust</button>
+                </div>
+                <div id="voteMessage" class="vote-msg">Please login to vote.</div>
+                
+                <div class="chart-wrapper">
+                    <canvas id="pollChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="log-container">
+                <h3>Connection Logs</h3>
+                <ul id="logList"></ul>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

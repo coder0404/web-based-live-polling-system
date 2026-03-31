@@ -1,0 +1,18 @@
+# Compiled binaries
+server/polling_server
+server/remote_desktop_server
+server/*.o
+
+# Database files
+server/*.db
+
+# Certificates and keys (Security)
+server/*.key
+# server/*.crt  # Optional: keep the certificate if you want others to use the same one, but keep the key secret!
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Documentation outputs (optional, if you want to keep the final PDF out of the repo)
+# docs/*.pdf
